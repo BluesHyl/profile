@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+   "module": "ESNext",
+   "lib": [
+     "ESNext",
+      "DOM",
+   ],
+   "target": "ESNext",
+   "experimentalDecorators": true,
+   "emitDecoratorMetadata": true
+  }
+}
