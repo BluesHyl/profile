@@ -1,12 +1,19 @@
 {
   "compilerOptions": {
    "module": "ESNext",
+   "moduleResolution": "node",
    "lib": [
      "ESNext",
-      "DOM",
+     "ES2015",
+     "ES2017",
+     "DOM"
    ],
    "target": "ESNext",
    "experimentalDecorators": true,
-   "emitDecoratorMetadata": true
+   "emitDecoratorMetadata": true,
+   "esModuleInterop": true,
+   "allowSyntheticDefaultImports": true,
+   "strict": false,
+   "skipLibCheck": true
   }
 }
